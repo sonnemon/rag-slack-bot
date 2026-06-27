@@ -1,0 +1,20 @@
+# Entorno virtual
+.venv/
+venv/
+
+# Variables de entorno (secretos)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Editores
+.vscode/
+.idea/
+
+# Claude
+.claude/
+.mcp.json
