@@ -1,5 +1,7 @@
 # slack-bot-rag
 
+[![CI](https://github.com/sonnemon/rag-slack-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/sonnemon/rag-slack-bot/actions/workflows/ci.yml)
+
 A Slack bot with Retrieval-Augmented Generation (RAG). Mention it in a thread and
 it either **saves the thread** as knowledge or **answers questions** from what was
 saved — grounded in your own conversations, with source citations.
@@ -159,6 +161,20 @@ Invite the bot to a channel, then mention it:
 - **Ask** — `@bot how do we roll back a staging deploy?`
   The bot replies with "🔎 Searching…", then the answer plus source links.
 - **Just `@bot`** → a help message.
+
+---
+
+## Development
+
+Tests are fully mocked — no API keys, network, or database needed:
+
+```bash
+.venv/bin/pip install -r requirements-dev.txt
+.venv/bin/pytest -q
+```
+
+CI runs the same suite on every push and pull request
+(`.github/workflows/ci.yml`).
 
 ---
 
